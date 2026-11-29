@@ -22,7 +22,7 @@ if [ $count_Paramets -lt 5 ]; then # If has less then 5 parameters
     echo "      ffsubsync reference.srt -i unsynchronized.srt -o synchronized.srt"
 
     echo -e "\nRunning: $(ls $HERE/opt/python3.*/bin/$prog_name) $@\n"
-    "$HERE"/opt/python3.*/bin/"$prog_name" "$@"
+    "$HERE"/opt/python3.*/bin/python3.* "$HERE"/opt/python3.*/bin/"$prog_name" "$@"
 else
     # Add the current directory, $PWD, to the 3 parameters with files
     sec_par="$PWD/$1" # second parameter
@@ -41,6 +41,6 @@ else
     shift
 
     echo -e "\nRunning: $(ls $HERE/opt/python3.*/bin/$prog_name) $sec_par $thi_par $for_par $fif_par $sex_par $@\n"
-    "$HERE"/opt/python3.*/bin/"$prog_name" "$sec_par" "$thi_par" "$for_par" "$fif_par" "$sex_par" "$@"
+    "$HERE"/opt/python3.*/bin/python3.* "$HERE"/opt/python3.*/bin/"$prog_name" "$sec_par" "$thi_par" "$for_par" "$fif_par" "$sex_par" "$@"
 fi
 echo
